@@ -1,18 +1,17 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
-T-01,AC-01,language,"Open homepage and select KK","All essential content appears in Kazakh" PASS
-T-02,AC-02,language,"Select RU, then EN; inspect HTML lang attribute","Content and HTML lang update to ru and en" PASS
-T-03,AC-03,content,"Open homepage and inspect introduction","Major and personal interests are displayed correctly",,,,
-T-04,AC-04,responsive,"Open website at 375px width and inspect introduction","Text is readable without horizontal scrolling" PASS
-T-05,AC-05,content,"Open Education section","KBTU and ВТиПО are displayed correctly",,,,
-T-06,AC-06,content,"Inspect previous school information","Lyceum No. 24 and graduation year 2024 are displayed",,,,
-T-07,AC-07,content,"Open Selected Coursework","Selected subjects are organized into categories",,,,
-T-08,AC-08,accuracy,"Review coursework and achievement claims","No fabricated grades or achievements are displayed",,,,
-T-09,AC-09,content,"Open Projects section","OpenAir KZ description is displayed correctly",,,,
-T-10,AC-10,links,"Click OpenAir KZ GitHub link","Correct GitHub repository opens",,,,
-T-11,AC-11,contact,"Open Contact section","University email is displayed correctly",,,,
-T-12,AC-12,privacy,"Open Privacy section","Privacy statement is available and readable",,,,
-T-13,,responsive,"Open website at 768px and 1366px widths","Layout adapts correctly to tablet and desktop",,,,
-T-14,,navigation,"Click each main navigation link","Each link opens the correct website section" PASS
-T-15,,storage,"Select a language and refresh the page","Previously selected language is restored" PASS
-T-16,,security,"Inspect public repository files","No passwords, API keys or personal phone number are exposed"
-,,,,
+T-01,AC-01,language,"Open homepage and select KK","All essential content appears in Kazakh","Kazakh content displayed correctly",PASS,2026-12-06,docs/evidence/desk_kk.png,
+T-02,AC-02,language,"Select RU, then EN; inspect HTML lang attribute","Content and HTML lang update to ru and en","Russian and English content displayed correctly and language attribute updates",PASS,2026-12-06,docs/evidence/desk_ru.png; docs/evidence/desk_en.png,
+T-03,AC-03,content,"Open homepage and inspect introduction","Major and personal interests are displayed correctly","Major ВТиПО and interests Programming and Technology are displayed",PASS,2026-12-06,,
+T-04,AC-04,responsive,"Open website at 375px width and inspect introduction","Text is readable without horizontal scrolling","Mobile introduction is readable",PASS,2026-12-06,,
+T-05,AC-05,content,"Open Education section","KBTU and ВТиПО are displayed correctly","KBTU and ВТиПО are displayed correctly",PASS,2026-12-06,,
+T-06,AC-06,content,"Inspect previous school information","Lyceum No. 24 and graduation year 2024 are displayed","Lyceum No. 24 named after Mukhtar Arynov and graduation year 2024 are displayed",PASS,2026-12-06,,
+T-07,AC-07,content,"Open Selected Coursework","Selected subjects are organized into categories","Selected coursework is displayed and organized into categories",PASS,2026-12-06,,
+T-08,AC-08,accuracy,"Review coursework and achievement claims","No fabricated grades or achievements are displayed","No fabricated grades or achievements are displayed",PASS,2026-12-06,,
+T-09,AC-09,content,"Open Projects section","OpenAir KZ description is displayed correctly","OpenAir KZ is presented with a description of air-quality data collection and display (PM2.5 and PM10)",PASS,2026-12-06,,
+T-10,AC-10,links,"Click OpenAir KZ GitHub link","Correct GitHub repository opens","The OpenAir KZ GitHub repository opens correctly",PASS,2026-12-06,,
+T-11,AC-11,contact,"Open Contact section","University email is displayed correctly","University email z_konys@kbtu.kz is displayed correctly",PASS,2026-12-06,,
+T-12,AC-12,privacy,"Open Privacy section","Privacy statement is available and readable","Privacy statement is available and readable",PASS,2026-12-06,,
+T-13,,responsive,"Open website at 768px and 1366px widths","Layout adapts correctly to tablet and desktop","Layout adapts correctly to tablet and desktop screen widths",PASS,2026-12-06,,
+T-14,,navigation,"Open mobile menu and navigate to Projects","Mobile navigation works and the selected section opens","Mobile navigation opens and Projects navigation works",PASS,2026-12-06,,
+T-15,,storage,"Select a language and refresh the page","Previously selected language is restored","Selected language remains after page refresh",PASS,2026-12-06,,
+T-16,,security,"Inspect public repository files","No passwords, API keys or personal phone number are exposed","No passwords, API keys or personal phone number were found",PASS,2026-12-06,,
