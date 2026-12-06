@@ -1,0 +1,28 @@
+
+@startuml
+title Personal Portfolio Website - Component Diagram
+
+package "Client Side" {
+    [Web Browser] as Browser
+
+    component "index.html\nWebsite Structure" as HTML
+    component "style.css\nVisual Design" as CSS
+    component "script.js\nWebsite Logic" as JS
+
+    database "localStorage\nLanguage Preference" as Storage
+}
+
+cloud "External Services" {
+    [GitHub Repository\nOpenAir KZ] as GitHub
+}
+
+Browser --> HTML : Loads
+Browser --> CSS : Applies styles
+Browser --> JS : Executes
+
+JS --> Storage : Saves and reads\nselected language
+JS --> HTML : Updates page content\nand language
+
+Browser --> GitHub : Opens project link
+
+@enduml
