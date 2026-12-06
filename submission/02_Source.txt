@@ -1,0 +1,43 @@
+PROJECT SOURCE INFORMATION
+
+Student: Zhankozha Konys
+Student ID: 24B031141
+Group: Tue, 13 - 16
+University: KBTU
+Major: ВТиПО
+
+Project: Personal Portfolio Website
+
+Source Code Repository:
+https://github.com/ZhanQo/tsis01-24B031141
+
+Public Website:
+https://zhankozha-portfolio.infinityfreeapp.com
+
+Vibe Coding Platform:
+Bolt.new
+
+Bolt Project:
+https://bolt.new/~/sb1-ct8my54s?focus=create-project
+
+Technologies:
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+Hosting:
+InfinityFree
+
+Supported Languages:
+- Kazakh
+- Russian
+- English
+
+Project Type:
+Static multilingual personal portfolio website.
+
+Authentication:
+Not implemented.
+
+Backend:
+Not implemented.
