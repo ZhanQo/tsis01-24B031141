@@ -1,0 +1,21 @@
+type,id,title,description,priority,iteration,acceptance_criteria
+FR,FR-01,Language support,"The website must support Kazakh, Russian and English.",High,Iteration 2,
+FR,FR-02,Language switching,"Visitors must be able to switch languages.",High,Iteration 2,AC-01; AC-02
+FR,FR-03,Personal introduction,"The homepage must display a personal introduction.",High,Iteration 1,AC-03; AC-04
+FR,FR-04,Education,"The website must present the student's education.",High,Iteration 1,AC-05; AC-06
+FR,FR-05,Coursework and interests,"The website must display selected coursework and interests.",High,Iteration 1,AC-07; AC-08
+FR,FR-06,OpenAir KZ project,"The website must present the OpenAir KZ project.",High,Iteration 1,AC-09; AC-10
+FR,FR-07,Career and contact,"The website must display future career plans and contact information.",High,Iteration 2,AC-11
+FR,FR-08,Navigation and privacy,"The website must provide accessible navigation and a privacy statement.",High,Iteration 2,AC-12
+NFR,NFR-01,Responsive design,"The website must be responsive on desktop, tablet and mobile devices.",High,Iteration 1,
+NFR,NFR-02,Usability,"The interface must be simple and easy to navigate.",High,Iteration 1,
+NFR,NFR-03,Translation quality,"Essential content must be translated into all three languages.",High,Iteration 2,
+NFR,NFR-04,Privacy,"The website must avoid exposing sensitive personal information.",High,Iteration 2,
+NFR,NFR-05,Accessibility,"The website must use semantic HTML and accessible controls.",Medium,Iteration 2,
+NFR,NFR-06,Maintainability,"The code must be organized and maintainable.",Medium,Iteration 2,
+US,US-01,Language Selection,"As a visitor, I want to change the website language so that I can read content in my preferred language.",High,Iteration 2,"AC-01; AC-02"
+US,US-02,Personal Introduction,"As a visitor, I want to see a personal introduction so that I can understand who the website belongs to.",High,Iteration 1,"AC-03; AC-04"
+US,US-03,Education,"As a visitor, I want to explore education information so that I can understand the student's academic background.",High,Iteration 1,"AC-05; AC-06"
+US,US-04,Selected Coursework,"As a visitor, I want to view selected coursework so that I can understand the student's academic interests.",High,Iteration 1,"AC-07; AC-08"
+US,US-05,Projects,"As a visitor, I want to explore OpenAir KZ so that I can understand the student's project experience.",High,Iteration 1,"AC-09; AC-10"
+US,US-06,Contact and Privacy,"As a visitor, I want to find professional contact information and understand the privacy policy.",Medium,Iteration 2,"AC-11; AC-12"
