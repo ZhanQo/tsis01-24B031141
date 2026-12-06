@@ -1,0 +1,53 @@
+PROJECT DEMONSTRATION
+
+Student: Zhankozha Konys
+Student ID: 24B031141
+Group: Tue, 13 - 16
+
+1. PUBLIC WEBSITE
+
+Website URL:
+https://zhankozha-portfolio.infinityfreeapp.com
+
+2. SOURCE CODE
+
+GitHub Repository:
+https://github.com/ZhanQo/tsis01-24B031141
+
+3. PROJECT PLATFORM
+
+Vibe Coding Platform: Bolt.new
+
+Bolt Project:
+https://bolt.new/~/sb1-ct8my54s?focus=create-project
+
+4. DEMONSTRATION STEPS
+
+1. Open the public website.
+2. View the Introduction section.
+3. Navigate through the Education and Subjects sections.
+4. Open the Activities and Projects sections.
+5. View the OpenAir KZ project.
+6. Switch between Kazakh, Russian, and English.
+7. Refresh the page and check language persistence.
+8. Open the website on a mobile screen and test navigation.
+9. Review the Contact and Privacy sections.
+
+5. AUTHENTICATION
+
+No authentication is implemented.
+No test login or password is required.
+
+6. KNOWN LIMITATIONS
+
+- The website is a static frontend without a backend or database.
+- No authentication system is available.
+- Testing was performed manually by the student.
+- Independent testing by another person was not performed.
+
+7. FINAL GIT INFORMATION
+
+Release tag: v1.0
+Final commit SHA: TO BE ADDED AFTER THE FINAL COMMIT
+
+The final commit SHA must be replaced with the actual full 40-character Git commit identifier.
